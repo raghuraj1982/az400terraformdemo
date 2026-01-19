@@ -106,7 +106,7 @@ stages:
           - task: AzureCLI@2
             displayName: "Terraform import RG if exists (safe)"
             inputs:
-              azureSubscription: "SC-Azure-Terraform"
+              azureSubscription: "serviceconnectionaz400"
               scriptType: "ps"
               scriptLocation: "inlineScript"
               inlineScript: |
